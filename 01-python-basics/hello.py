@@ -1,4 +1,7 @@
+#testing printing
 print("Welcome!")
+
+#tetsing on using define function (def)
 
 asking_for_greeting = input("Enter your name: ")
 
