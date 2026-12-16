@@ -10,6 +10,17 @@ DOB = input("Your Date of Birth:")
 POB = input("Your Place of Birth:")
 email = input("Your email:")
 
+#conclude in one variable
+person_info = {
+    'name': name,
+    'age': age,
+    'tel': tel,
+    'address': address,
+    'DOB': DOB,
+    'POB': POB,
+    'email': email
+}
+
 #multi print value
 print("Hello", name, age, tel, address)
 
@@ -17,3 +28,6 @@ print("Hello", name, age, tel, address)
 print(DOB)
 print(POB)
 print(email)
+
+#print all in one variable
+print(person_info)
